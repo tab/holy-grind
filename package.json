@@ -16,7 +16,7 @@
   "dependencies": {
     "@picocss/pico": "^2.1.1",
     "formik": "^2.4.9",
-    "i18next": "^25.8.4",
+    "i18next": "^26.0.3",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-i18next": "^16.5.4"
